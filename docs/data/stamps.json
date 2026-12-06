@@ -3675,5 +3675,16 @@
    "https://a.pool.eternitywall.com",
    "https://finney.calendar.eternitywall.com"
   ]
+ },
+ {
+  "seq": 1345,
+  "hash": "dd191f20e68b7f3cf4836c4a27a02a7a5b036608115731a2106b2edcdd09a455",
+  "at": "2026-12-06T12:17:29.880Z",
+  "file": "ots/001345-dd191f20e68b.ots",
+  "calendars": [
+   "https://b.pool.opentimestamps.org",
+   "https://a.pool.eternitywall.com",
+   "https://finney.calendar.eternitywall.com"
+  ]
  }
 ]
