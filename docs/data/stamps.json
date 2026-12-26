@@ -4451,5 +4451,15 @@
    "https://a.pool.eternitywall.com",
    "https://finney.calendar.eternitywall.com"
   ]
+ },
+ {
+  "seq": 1644,
+  "hash": "df9bf844482f5db7e7f026e808a1f55ea61dcaa711de588540afe0d9aef549d0",
+  "at": "2026-12-26T06:13:11.960Z",
+  "file": "ots/001644-df9bf844482f.ots",
+  "calendars": [
+   "https://a.pool.eternitywall.com",
+   "https://finney.calendar.eternitywall.com"
+  ]
  }
 ]
